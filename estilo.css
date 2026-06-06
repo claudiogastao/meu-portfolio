@@ -1,0 +1,288 @@
+/*seletor{propriedade:valor;}*/
+
+/*@import url(FONTES IMPORTADAS DO GOOGLE FONTS);*/ 
+
+*{margin:0; padding:0;} /*remove as margens e os espaçamentos padrões dos elementos do HTML*/
+
+body {
+    background-color:rgb(24, 24, 24); /*cor de fundo do site*/
+    font-family: 'Helvetica Neue' Helvetica, Arial, sans-serif; /*fonte do site, caso a primeira fonte não seja carregada, a próxima fonte será utilizada, e assim por diante*/
+}
+
+header, img {
+    width:100%; /*garante que o header e as imagens ocupam toda a largura da tela*/ 
+    height: 400; /*define a altura do header e das imagens, garantindo que elas tenham uma proporção adequada e se encaixe bem no layout do site*/
+    background-color:#555; /*cor de fundo do header, criando um contraste visual com o restante do site e destacando essa seção específica, tornando-a mais atraente e fácil de identificar para os visitantes do site*/
+}
+
+nav {
+    background-color:#555 ; /*cor de fundo do menu de navegação, criando um contraste visual com o restante do site e destacando essa seção específica, tornando-a mais atraente e fácil de identificar para os visitantes do site*/
+    text-align: center; /*alinha o conteúdo do menu de navegação ao centro, criando um visual mais equilibrado e atraente*/
+    padding: 1.2em; /*adiciona um espaçamento interno ao redor do conteúdo do menu de navegação, garantindo que os links e outros elementos dentro do menu não fiquem colados nas bordas, criando um visual mais organizado e agradável*/
+} 
+
+a {
+    color:rgb(250, 199, 117); /*cor dos links do menu de navegação, criando um contraste visual com o fundo do menu e tornando os links mais visíveis e atraentes para os visitantes do site*/
+    margin: 2em; /*adiciona um espaçamento ao redor dos links do menu de navegação, garantindo que eles não fiquem colados uns nos outros, criando um visual mais organizado e fácil de ler, além de melhorar a usabilidade do menu, facilitando a interação dos visitantes com os links*/
+    font-family: 'Avenir', 'Helvetica Neue', Helvetica, Arial, sans-serif; /*define a fonte dos links do menu de navegação, criando um visual mais moderno e atraente para os visitantes do site, além de melhorar a legibilidade dos links, tornando-os mais fáceis de ler e entender*/
+    font-size: 1em; /*define o tamanho da fonte dos links do menu de navegação, garantindo que eles sejam legíveis e se encaixem bem no layout do menu, evitando que os links fiquem muito pequenos ou muito grandes em relação ao restante do conteúdo do menu*/
+    text-decoration: none; /*remove a decoração padrão dos links, como sublinhado, criando um visual mais limpo e moderno para os links do menu de navegação, além de melhorar a legibilidade dos links, tornando-os mais fáceis de ler e entender*/
+    font-weight: bold; /*define o peso da fonte dos links do menu de navegação como negrito, criando um visual mais forte e atraente para os links, além de melhorar a legibilidade dos links, tornando-os mais fáceis de ler e entender*/
+}
+
+a:hover{
+    color:rgb(235, 238, 242); /*cor do link quando mouse estiver sobre ele*/
+}
+
+a:active{
+}
+
+a:visited{
+}
+
+a:link{
+}
+
+
+main, section {
+    padding: 80px 120px; /*adiciona um espaçamento interno ao redor do conteúdo principal e das seções do site, garantindo que o conteúdo não fique colado nas bordas da tela, criando um visual mais organizado e agradável, além de melhorar a legibilidade do conteúdo, tornando-o mais fácil de ler e entender*/
+    box-sizing: border-box; /*garante que o espaçamento interno adicionado ao conteúdo principal e às seções do site seja incluído no cálculo da largura total dos elementos, evitando que o conteúdo fique distorcido ou desproporcional em relação ao restante do layout do site, além de melhorar a consistência visual do site, garantindo que os elementos sejam dimensionados de forma adequada e se encaixem bem no layout geral do site*/
+} 
+
+h1 { font: 40px  'Avenir', 'Helvetica Neue', Helvetica, Arial, sans-serif; /*define a fonte do título principal do site, criando um visual mais moderno e atraente para os visitantes do site, além de melhorar a legibilidade do título, tornando-o mais fácil de ler e entender*/
+    color: rgb(250, 199, 117); /*cor do título principal do site, criando um contraste visual com o fundo do site e tornando o título mais visível e atraente para os visitantes do site*/
+    text-align: center; /*alinha o título principal do site ao centro, criando um visual mais equilibrado e atraente para os visitantes do site, além de melhorar a legibilidade do título, tornando-o mais fácil de ler e entender*/
+    margin-bottom: 1em; /*adiciona um espaçamento abaixo do título principal do site, separando o conteúdo do título e criando um visual mais organizado para os visitantes do site, além de melhorar a legibilidade do conteúdo, tornando-o mais fácil de ler e entender*/
+    font-weight: bold; /*define o peso da fonte do título principal do site como negrito, criando um visual mais forte e atraente para o título, além de melhorar a legibilidade do título, tornando-o mais fácil de ler e entender*/
+    
+}
+
+h2 { font: 30px  'Avenir', 'Helvetica Neue', Helvetica, Arial, sans-serif; /*define a fonte dos títulos secundários do site, criando um visual mais moderno e atraente para os visitantes do site, além de melhorar a legibilidade dos títulos, tornando-os mais fáceis de ler e entender*/
+    color: rgb(250, 199, 117); /*cor dos títulos secundários do site, criando um contraste visual com o fundo do site e tornando os títulos mais visíveis e atraentes para os visitantes do site*/
+    text-align: left; /*alinha os títulos secundários do site à esquerda, criando um visual mais organizado e fácil de ler, pois as linhas do texto ficam alinhadas à esquerda, formando uma borda reta apenas no lado esquerdo do parágrafo*/
+    margin-bottom: 1em; /*adiciona um espaçamento abaixo dos títulos secundários do site, separando o conteúdo dos títulos e criando um visual mais organizado para os visitantes do site, além de melhorar a legibilidade do conteúdo, tornando-o mais fácil de ler e entender*/
+    font-weight: bold; /*define o peso da fonte dos títulos secundários do site como negrito, criando um visual mais forte e atraente para os títulos, além de melhorar a legibilidade dos títulos, tornando-os mais fáceis de ler e entender*/
+}
+
+p{
+    font: 20px  'San Francisco', Helvetica, Arial, sans-serif;
+    color: rgb(250, 199, 117);
+    text-align: justify; /*alinha o texto do paragrafo, criando um visual mais organizado e fácil de ler, pois as linhas do texto ficam alinhadas tanto à esquerda quanto à direita, formando uma borda reta em ambos os lados do parágrafo*/
+    line-height: 1.5em; /*aumenta o espaçamento entre as linhas do paragrafo*/
+    text-indent: 20px; /*adiciona um recuo na primeira linha do paragrafo*/
+}    
+
+#pag-vantagens{
+    background-color: #555; /*cor de fundo da seção de vantagens, criando um contraste visual com o restante do site e destacando essa seção específica, tornando-a mais atraente e fácil de identificar para os visitantes do site*/
+}
+
+#pag-vantagens p{
+    font-weight: bold;/*desejo formatar só o paragrafo do id pag-vantagens*/
+} 
+
+
+#vant {
+    font: 25px  'San Francisco', Helvetica, Arial, sans-serif;
+    color: rgb(250, 199, 117); /*cor do texto do paragrafo, criando um contraste visual com o fundo da seção de vantagens e tornando o texto mais visível e atraente para os visitantes do site*/
+    text-align: left; /*alinha o texto do paragrafo, criando um visual mais organizado e fácil de ler, pois as linhas do texto ficam alinhadas tanto à esquerda quanto à direita, formando uma borda reta em ambos os lados do parágrafo*/
+}   
+
+ul{
+    font: 20px 'San Francisco', Helvetica, Arial, sans-serif;
+    color:rgb(24, 24, 24);
+    margin-left: 30px; /*aumenta a margem esquerda da lista*/
+    padding-top: 20px; /*aumenta o espaçamento entre a lista e o próximo elemento*/
+    text-align: left; /*alinha o texto da lista à esquerda, criando um visual mais organizado e fácil de ler, pois as linhas do texto ficam alinhadas à esquerda, formando uma borda reta apenas no lado esquerdo do parágrafo*/    
+    list-style-type: circle; /*define o tipo de marcador da lista como círculo*/
+    list-style-position: inside; /*coloca os marcadores dentro da caixa de conteúdo da lista*/
+    text-shadow: 1px 1px 2px black; /*adiciona uma sombra ao texto da lista, criando um efeito de profundidade e de destaque, fazendo com que o texto se destaque visualmente do restante do conteúdo da seção de vantagens, melhorando a legibilidade e a estética geral da seção de vantagens*/
+}
+
+li{
+    color: rgb(250, 199, 117); /*cor dos itens da lista*/
+    margin-bottom: 10px; /*aumenta o espaçamento entre os itens da lista*/
+}
+
+.container{
+    display: flex; /*define o container como flexível, (POSSIBILITA OS CARDS FICAR LADO A LADO) permitindo que os elementos dentro dele sejam organizados de forma flexível e responsiva*/
+    gap: 2em; /*define um espaçamento de 2em entre os cards*/ 
+
+}
+
+.card{
+    width: 24%; /*define a largura do card, garantindo que ele ocupe uma parte proporcional da tela e se encaixe bem no layout do site*/
+    background-color:#555; /*cor de fundo do card*/
+    border-radius: 20px; /*arredonda os cantos do card, dando um visual mais suave e moderna*/
+    box-shadow: 10px 10px 10px goldenrod; /*adiciona uma sombra ao redor do card, criando um efeito de profundidade e de destaque, fazendo com que o card se destaque visualmente do restante do conteudo da página*/
+    text-shadow: 1px 1px 2px black; /*adiciona uma sombra ao texto dentro do card, criando um efeito de profundidade e de destaque, fazendo com que o texto se destaque visualmente do restante do conteúdo do card, melhorando a legibilidade e a estética geral do card*/
+    transition: 1s; /*adiciona uma transição suave ao efeito de hover do card, criando um visual mais fluido e agradável para os visitantes do site, além de melhorar a experiência do usuário, tornando a interação com o card mais intuitiva e atraente*/
+}
+.card:hover{    
+    box-shadow: 15px 15px 15px goldenrod; /*aumenta a sombra do card quando o mouse estiver sobre ele*/
+
+}
+.img-card{
+    border-radius: 20px 20px 0 0; /*arredonda os cantos superiores da imagem do card, criando um visual mais harmonioso e integrado com o design geral do card*/
+    height: 350px; /*define a altura da imagem do card, garantindo que ela tenha uma proporção adequada e se encaixe bem no layout do card, evitando que a imagem fique distorcida ou desproporcional em relação ao restante do conteúdo do card*/   
+}
+
+.card-texto{
+    padding: 1.2em; /*adiciona um espaçamento interno ao redor do conteúdo do card, garantindo que o texto e as imagens dentro do card não fiquem coladas nas bordas, criando um visual mais organizado e agradável*/
+}
+
+.card-texto p{
+    font: 18px 'San Francisco', Helvetica, Arial, sans-serif;
+    color: rgb(250, 199, 117);
+    text-align: justify; /*alinha o texto do paragrafo dentro do card, criando um visual mais organizado e fácil de ler, pois as linhas do texto ficam alinhadas tanto à esquerda quanto à direita, formando uma borda reta em ambos os lados do parágrafo*/
+    line-height: 1.2em; /*aumenta o espaçamento entre as linhas do paragrafo dentro do card*/
+    text-indent: 20px; /*adiciona um recuo na primeira linha do paragrafo dentro do card*/
+}
+
+h3{ 
+    font: 'Avenir', 'Helvetica Neue', Helvetica, Arial, sans-serif; /*define a fonte de titulo do card*/
+    color:FFF; /*cor do titulo do card*/
+    font-size:30px; /*tamanho do titulo do card*/
+    text-align: center; /*alinha o titulo do card ao centro, criando um visual mais equilibrado e atraente*/
+    margin-bottom: 10px; /*adiciona um espaçamento abaixo do título do card, separando o conteúdo do título e criando um visual mais organizado*/
+}
+
+h4{ 
+    font: 'Avenir', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color:FFF;
+    font-size:30px; /*tamanho do titulo do card*/
+    text-align: :left; /*alinha o titulo do card à esquerda, criando um visual mais organizado e fácil de ler, pois as linhas do texto ficam alinhadas à esquerda, formando uma borda reta apenas no lado esquerdo do parágrafo*/
+     margin-bottom: 10px; /*adiciona um espaçamento abaixo do título do card, separando o conteúdo do título e criando um visual mais organizado*/
+    text-shadow: 1px 1px 2px black; /*adiciona uma sombra ao texto do título do card, criando um efeito de profundidade e de destaque, fazendo com que o título se destaque visualmente do restante do conteúdo do card, melhorando a legibilidade e a estética geral do card*/
+}
+
+#pag-estrategia{
+    background-color: #555; /*cor de fundo da seção de estratégia, criando um contraste visual com o restante do site e destacando essa seção específica, tornando-a mais atraente e fácil de identificar para os visitantes do site*/
+}
+
+.container-estrategia{
+    display: flex; /*define o container como flexível, permitindo que os elementos dentro dele sejam organizados de forma flexível e responsiva, além de criar um layout mais moderno e atraente para os visitantes do site, melhorando a experiência do usuário e a estética geral da seção de estratégia*/
+    gap: 20px; /*define um espaçamento de 2em entre os elementos dentro do container, garantindo que eles não fiquem colados uns nos outros, criando um visual mais organizado e fácil de ler, além de melhorar a usabilidade da seção de estratégia, facilitando a interação dos visitantes com o conteúdo da seção*/
+}
+
+.textos-estrategia{
+    padding: 20px; /*adiciona um espaçamento interno ao redor do conteúdo de texto da seção de estratégia, garantindo que o texto não fique colado nas bordas do container, criando um visual mais organizado e agradável para os visitantes do site, além de melhorar a legibilidade do conteúdo, tornando-o mais fácil de ler e entender*/
+    text-shadow: 1px 1px 2px black; /*adiciona uma sombra ao texto dentro da seção de estratégia, criando um efeito de profundidade e de destaque, fazendo com que o texto se destaque visualmente do restante do conteúdo da seção de estratégia, melhorando a legibilidade e a estética geral da seção*/
+
+}
+
+.container-imagens{
+    margin-top: 40px; /*adiciona um espaçamento acima do container de imagens, separando-o do conteúdo acima e criando um visual mais organizado para os visitantes do site, além de melhorar a legibilidade do conteúdo, tornando-o mais fácil de ler e entender*/
+    display: flex; /*define o container como flexível, permitindo que os elementos dentro dele sejam organizados de forma flexível e responsiva, além de criar um layout mais moderno e atraente para os visitantes do site, melhorando a experiência do usuário e a estética geral da seção de contato*/
+    gap: 10px; /*define um espaçamento de 20px entre os elementos dentro do container, garantindo que eles não fiquem colados uns nos outros, criando um visual mais organizado e fácil de ler, além de melhorar a usabilidade da seção de contato, facilitando a interação dos visitantes com o conteúdo da seção*/
+    justify-content: center; /*alinha os elementos dentro do container ao centro, criando um visual mais equilibrado e atraente para os visitantes do site, além de melhorar a legibilidade do conteúdo da seção de contato, tornando-o mais fácil de ler e entender*/
+}
+
+.img-contato{
+    width: 30px; /*define a largura da imagem de contato, garantindo que ela tenha uma proporção adequada e se encaixe bem no layout do site, evitando que a imagem fique distorcida ou desproporcional em relação ao restante do conteúdo da seção de contato*/
+    height: 30px; /*define a altura da imagem de contato, garantindo que ela tenha uma proporção adequada e se encaixe bem no layout do site, evitando que a imagem fique distorcida ou desproporcional em relação ao restante do conteúdo da seção de contato*/
+    background-color: #555; /*cor de fundo da imagem de contato, criando um contraste visual com o restante do site e destacando essa seção específica, tornando-a mais atraente e fácil de identificar para os visitantes do site*/
+    margin-top: 10px; /*adiciona um espaçamento acima da imagem de contato, separando-a do conteúdo acima e criando um visual mais organizado*/
+    justify-content: center; /*alinha a imagem de contato ao centro, criando um visual mais equilibrado e atraente para os visitantes do site, além de melhorar a legibilidade do conteúdo da seção de contato, tornando-o mais fácil de ler e entender*/
+}
+
+
+video{
+    width: 400px; /*define a largura do vídeo, garantindo que ele tenha uma proporção adequada e se encaixe bem no layout do site, evitando que o vídeo fique distorcido ou desproporcional em relação ao restante do conteúdo da seção de estratégia*/
+}
+
+footer {
+    background-color: black; /*cor de fundo do rodapé, criando um contraste visual com o restante do site e destacando essa seção específica, tornando-a mais atraente e fácil de identificar para os visitantes do site*/
+    padding: 1.5em; /*adiciona um espaçamento interno ao redor do conteúdo do rodapé, garantindo que o texto e os links dentro do rodapé não fiquem colados nas bordas, criando um visual mais organizado e agradável, além de melhorar a legibilidade do conteúdo do rodapé, tornando-o mais fácil de ler e entender*/
+}
+
+footer p {
+    color: FFF; /*cor do texto do rodapé, criando um contraste visual com o fundo do rodapé e tornando o texto mais visível e atraente para os visitantes do site*/
+    font-size: 1em; /*define o tamanho da fonte do texto do rodapé, garantindo que ele seja legível e se encaixe bem no layout do rodapé, evitando que o texto fique muito pequeno ou muito grande em relação ao restante do conteúdo do rodapé*/
+    text-align: center; /*alinha o conteúdo do rodapé ao centro, criando um visual mais equilibrado e atraente para os visitantes do site, além de melhorar a legibilidade do conteúdo do rodapé, tornando-o mais fácil de ler e entender*/
+}
+
+footer a {
+    font-size: 1.5em; /*define o tamanho da fonte dos links do rodapé, garantindo que eles sejam legíveis e se encaixem bem no layout do rodapé, evitando que os links fiquem muito pequenos ou muito grandes em relação ao restante do conteúdo do rodapé*/
+    color: FFF; /*cor dos links do rodapé, criando um contraste visual com
+    margin: 0; /*remove as margens dos links do rodapé, garantindo que eles fiquem alinhados corretamente dentro do layout do rodapé, evitando que os links fiquem deslocados ou desorganizados em relação ao restante do conteúdo do rodapé*/
+    font-weight: 700; /*define o peso da fonte dos links do rodapé como negrito, criando um visual mais forte e atraente para os links, além de melhorar a legibilidade dos links, tornando-os mais fáceis de ler e entender*/
+}
+
+/*página de contatos*/
+
+#pag-contatos{
+    background-color: rgb(24, 24, 24); /*cor de fundo da seção de contatos, criando um contraste visual com o restante do site e destacando essa seção específica, tornando-a mais atraente e fácil de identificar para os visitantes do site*/
+}
+
+#pag-contatos p{
+    text-align: center; /*alinha o texto do paragrafo da seção de contatos ao centro, criando um visual mais equilibrado e atraente para os visitantes do site, além de melhorar a legibilidade do conteúdo, tornando-o mais fácil de ler e entender*/
+    text-shadow: 1px 1px 2px black; /*adiciona uma sombra ao texto do paragrafo da seção de contatos, criando um efeito de profundidade e de destaque, fazendo com que o texto se destaque visualmente do restante do conteúdo da seção de contatos, melhorando a legibilidade e a estética geral da seção de contatos*/
+    margin-bottom: 20px; /*adiciona um espaçamento abaixo do paragrafo da seção de contatos, separando o conteúdo do paragrafo e criando um visual mais organizado para os visitantes do site, além de melhorar a legibilidade do conteúdo, tornando-o mais fácil de ler e entender*/
+}
+
+form{
+    width: 400px; /*define a largura do formulário, garantindo que ele ocupe uma parte proporcional da tela e se encaixe bem no layout do site, evitando que o formulário fique muito pequeno ou muito grande em relação ao restante do conteúdo da seção de contatos*/
+    margin:auto; /*centraliza o formulário horizontalmente dentro do layout da seção de contatos, criando um visual mais equilibrado e atraente para os visitantes do site, além de melhorar a legibilidade do conteúdo do formulário, tornando-o mais fácil de ler e entender*/
+
+}
+
+input, select, textarea{
+    width: 100%; /*define a largura dos campos de entrada do formulário, garantindo que eles ocupem toda a largura disponível dentro do layout do formulário, evitando que os campos fiquem muito pequenos ou muito grandes em relação ao restante do conteúdo do formulário*/
+    height: 30px; /*define a altura dos campos de entrada do formulário, garantindo que eles tenham uma proporção adequada e se encaixem bem no layout do formulário, evitando que os campos fiquem distorcidos ou desproporcionais em relação ao restante do conteúdo do formulário*/
+    margin-bottom: 10px; /*adiciona um espaçamento abaixo dos campos de*/
+    padding-left: 5px; /*adiciona um espaçamento interno à esquerda dos campos de entrada do formulário, garantindo que o texto digitado pelos usuários não fique colado na borda do campo, criando um visual mais organizado e agradável para os visitantes do site, além de melhorar a legibilidade do conteúdo do formulário, tornando-o mais fácil de ler e entender*/
+    box-sizing: border-box; /*garante que o espaçamento interno adicionado aos campos de entrada do formulário seja incluído no cálculo da largura total dos campos, evitando que o conteúdo fique distorcido ou desproporcional em relação ao restante do layout do formulário, além de melhorar a consistência visual do formulário, garantindo que os elementos sejam dimensionados de forma adequada e se encaixem bem no layout geral do formulário*/
+    border: 1px solid black; /*adiciona uma borda sólida de 1 pixel ao redor dos campos de entrada do formulário, criando um visual mais definido e organizado para os campos, além de melhorar a usabilidade do formulário, facilitando a identificação dos campos pelos visitantes do site*/
+    font: 16px 'San Francisco', Helvetica, Arial, sans-serif;
+    color:#555; /*cor do texto digitado nos campos de entrada do formulário, criando um contraste visual com o fundo dos campos e tornando o texto mais visível e atraente para os visitantes do site, além de melhorar a legibilidade do conteúdo do formulário, tornando-o mais fácil de ler e entender*/
+}
+
+label, fieldset{
+    font: 18px 'San Francisco', Helvetica, Arial, sans-serif;
+    color: rgb(250, 199, 117); /*cor dos rótulos dos campos de entrada do formulário, criando um contraste visual com o fundo da seção de contatos e tornando os rótulos mais visíveis e atraentes para os visitantes do site*/
+    margin-bottom: 5px; /*adiciona um espaçamento abaixo dos rótulos dos campos de entrada do formulário, separando-os dos campos e criando um visual mais organizado para os visitantes do site, além de melhorar a legibilidade dos rótulos, tornando-os mais fáceis de ler e entender*/
+    display: block; /*define os rótulos dos campos de entrada do formulário como elementos de bloco, garantindo que eles ocupem toda a largura disponível e se encaixem bem no layout do formulário, evitando que os rótulos fiquem colados uns nos outros ou com os campos de entrada, criando um visual mais organizado e agradável para os visitantes do site*/
+    text-shadow: 1px 1px 2px black; /*adiciona uma sombra ao texto dos rótulos dos campos de entrada do formulário, criando um efeito de profundidade e de destaque, fazendo com que os rótulos se destaquem visualmente do restante do conteúdo da seção de contatos, melhorando a legibilidade e a estética geral da seção de contatos*/
+}
+
+fieldset{
+    display: flex; /*define o conjunto de campos do formulário como um container flexível, permitindo que os elementos dentro dele sejam organizados de forma flexível e responsiva, além de criar um layout mais moderno e atraente para os visitantes do site, melhorando a experiência do usuário e a estética geral da seção de contatos*/
+    flex-wrap: wrap; /*permite que os elementos dentro do conjunto de campos do formulário sejam organizados em várias linhas, caso necessário, garantindo que o layout do formulário seja flexível e responsivo, evitando que os elementos fiquem colados uns nos outros ou com os campos de entrada, criando um visual mais organizado e agradável para os visitantes do site*/
+    gap: 12px; /*define um espaçamento de 16px entre os elementos dentro do conjunto de campos do formulário, garantindo que eles não fiquem colados uns nos outros, criando um visual mais organizado e fácil de ler, além de melhorar a usabilidade do formulário, facilitando a interação dos visitantes com o conteúdo do formulário*/
+    align-items: left; /*alinha os elementos dentro do conjunto de campos do formulário ao centro, criando um visual mais equilibrado e atraente para os visitantes do site, além de melhorar a legibilidade do conteúdo da seção de contatos, tornando-o mais fácil de ler e entender*/
+    border: 1px solid rgb(250, 199, 117); /*adiciona uma borda sólida de 1 pixel ao redor do conjunto de campos do formulário, criando um visual mais definido e organizado para os campos, além de melhorar a usabilidade do formulário, facilitando a identificação dos campos pelos visitantes do site*/
+    margin-bottom: 10px; /*adiciona um espaçamento abaixo do conjunto de campos do formulário, separando-o do próximo elemento e criando um visual mais organizado para os visitantes do site, além de melhorar a legibilidade do conteúdo, tornando-o mais fácil de ler e entender*/
+    padding: 18px; /*adiciona um espaçamento interno ao redor do conteúdo do conjunto de campos do formulário, garantindo que o texto e os campos dentro do conjunto não fiquem colados nas bordas, criando um visual mais organizado e agradável para os visitantes do site, além de melhorar a legibilidade do conteúdo do conjunto de campos, tornando-o mais fácil de ler e entender*/
+    text-shadow: 1px 1px 2px black; /*adiciona uma sombra ao texto dentro do conjunto de campos do formulário, criando um efeito de profundidade e de destaque, fazendo com que o texto se destaque visualmente do restante do conteúdo da seção de contatos, melhorando a legibilidade e a estética geral da seção de contatos*/
+}
+
+#data-hora-aulas{
+    display: flex; /*define o container como flexível, permitindo que os elementos dentro dele sejam organizados de forma flexível e responsiva, além de criar um layout mais moderno e atraente para os visitantes do site, melhorando a experiência do usuário e a estética geral da seção de contatos*/
+    gap: 10px; /*define um espaçamento de 10px entre os elementos dentro do container, garantindo que eles não fiquem colados uns nos outros, criando um visual mais organizado e fácil de ler, além de melhorar a usabilidade da seção de contatos, facilitando a interação dos visitantes com o conteúdo da seção*/
+    align-items: justify; /*alinha os elementos dentro do container de forma justificada, criando um visual mais equilibrado e atraente para os visitantes do site, além de melhorar a legibilidade do conteúdo da seção de contatos, tornando-o mais fácil de ler e entender*/
+    justify-content: space-between; /*distribui os elementos dentro do container de forma espaçada, garantindo que eles fiquem alinhados corretamente e criando um visual mais organizado e agradável para os visitantes do site, além de melhorar a legibilidade do conteúdo da seção de contatos, tornando-o mais fácil de ler e entender*/
+}
+
+input[type="radio"], input[type="checkbox"] {
+    width: 15px; /*define a largura dos botões de envio e reset do formulário, garantindo que eles ocupem uma parte proporcional da largura do formulário e se encaixem bem no layout do formulário, evitando que os botões fiquem muito pequenos ou muito grandes em relação ao restante do conteúdo do formulário*/
+    height: 15px; /*define a altura dos botões de envio e reset do formulário, garantindo que eles tenham uma proporção adequada e se encaixem bem no layout do formulário, evitando que os botões fiquem distorcidos ou desproporcionais em relação ao restante do conteúdo do formulário*/
+}
+
+textarea{
+    height: 100px; /*define a altura do campo de texto do formulário, garantindo que ele tenha uma proporção adequada e se encaixe bem no layout do formulário, evitando que o campo de texto fique distorcido ou desproporcional em relação ao restante do conteúdo do formulário*/
+}
+
+#botoes-form{
+    display: flex; /*define o container como flexível, permitindo que os elementos dentro dele sejam organizados de forma flexível e responsiva, além de criar um layout mais moderno e atraente para os visitantes do site, melhorando a experiência do usuário e a estética geral da seção de contatos*/
+    }
+
+input[type="submit"], input[type="reset"]{
+    gap: 20px; /*define um espaçamento de 20px entre os botões de envio e reset do formulário, garantindo que eles não fiquem colados um no outro, criando um visual mais organizado e fácil de ler, além de melhorar a usabilidade do formulário, facilitando a interação dos visitantes com os botões de envio e reset*/
+    margin: 20px; /*adiciona um espaçamento ao redor do botão de envio do formulário, garantindo que ele não fique colado em outros elementos, criando um visual mais organizado e agradável para os visitantes do site, além de melhorar a usabilidade do formulário, facilitando a identificação e a interação dos visitantes com o botão de envio*/
+    background-color: rgb(112, 210, 154);
+    border-radius: 5px; /*arredonda os cantos dos botões de envio e reset do formulário, criando um visual mais suave e moderno para os botões, além de melhorar a estética geral do formulário, tornando-o mais atraente para os visitantes do site*/
+}
+
+input[type="reset"]{
+    background-color: rgb(238, 147, 147); /*cor de fundo do botão de reset do formulário, criando um contraste visual com o restante do site e destacando essa seção específica, tornando-a mais atraente e fácil de identificar para os visitantes do site*/
+}
